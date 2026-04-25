@@ -1,0 +1,13 @@
+{
+  "company_name": "Contoso Retail Finance Operations",
+  "currency": "USD",
+  "financial_year": "2026",
+  "tax_rate": 0.08,
+  "late_fee_percent": 0.03,
+  "default_markup": 1.15,
+  "high_expense_limit": 1000,
+  "very_high_expense_limit": 5000,
+  "shared_cost_allocation_mode": "percentage",
+  "report_owner": "Finance Operations Team",
+  "legacy_batch_id": "FINOPS-BATCH-00991"
+}

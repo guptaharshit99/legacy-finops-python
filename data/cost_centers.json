@@ -1,0 +1,44 @@
+{
+  "shared_costs": [
+    {
+      "name": "Corporate Cloud Platform",
+      "monthly_amount": 15000,
+      "allocation": {
+        "Engineering": 55,
+        "Sales": 10,
+        "Marketing": 10,
+        "Finance": 10,
+        "Operations": 15
+      }
+    },
+    {
+      "name": "Office Rent",
+      "monthly_amount": 21000,
+      "allocation": {
+        "Engineering": 25,
+        "Sales": 20,
+        "Marketing": 20,
+        "Finance": 15,
+        "Operations": 20
+      }
+    },
+    {
+      "name": "Security Monitoring",
+      "monthly_amount": 9000,
+      "allocation": {
+        "Engineering": 35,
+        "Sales": 15,
+        "Marketing": 15,
+        "Finance": 20,
+        "Operations": 15
+      }
+    }
+  ],
+  "project_overhead_rate": {
+    "Project Atlas": 12,
+    "Project Nova": 9,
+    "Brand Refresh": 8,
+    "ERP Cleanup": 6,
+    "Warehouse Sync": 10
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "Project Atlas": {
+    "owner_department": "Engineering",
+    "strategic": true,
+    "client": "Internal Platform",
+    "start_date": "2026-01-01"
+  },
+  "Project Nova": {
+    "owner_department": "Sales",
+    "strategic": false,
+    "client": "Enterprise Sales",
+    "start_date": "2026-01-03"
+  },
+  "Brand Refresh": {
+    "owner_department": "Marketing",
+    "strategic": true,
+    "client": "Corporate Marketing",
+    "start_date": "2026-01-15"
+  },
+  "ERP Cleanup": {
+    "owner_department": "Finance",
+    "strategic": false,
+    "client": "Finance Ops",
+    "start_date": "2026-01-10"
+  },
+  "Warehouse Sync": {
+    "owner_department": "Operations",
+    "strategic": true,
+    "client": "Supply Chain",
+    "start_date": "2026-01-20"
+  }
+}

@@ -1,0 +1,13 @@
+invoice_id,vendor,department,project,invoice_date,due_date,amount,status,disputed
+INV-001,AWS,Engineering,Project Atlas,2026-01-01,2026-01-31,4200,PAID,N
+INV-002,Azure,Engineering,Project Atlas,2026-02-01,2026-02-28,7600,UNPAID,N
+INV-003,GCP,Engineering,Project Atlas,2026-03-01,2026-03-31,9200,UNPAID,Y
+INV-004,United Airlines,Sales,Project Nova,2026-01-08,2026-02-08,3200,PAID,N
+INV-005,Hilton,Sales,Project Nova,2026-02-10,2026-03-10,5100,UNPAID,N
+INV-006,Adobe,Marketing,Brand Refresh,2026-02-15,2026-03-15,3400,PAID,N
+INV-007,Lufthansa,Marketing,Brand Refresh,2026-03-12,2026-04-12,6800,UNPAID,N
+INV-008,ExcelTools Inc,Finance,ERP Cleanup,2026-01-20,2026-02-20,1500,PAID,N
+INV-009,Finance Academy,Finance,ERP Cleanup,2026-03-19,2026-04-19,1200,UNPAID,N
+INV-010,Delta Airlines,Operations,Warehouse Sync,2026-01-21,2026-02-21,4800,PAID,N
+INV-011,Staples,Operations,Warehouse Sync,2026-03-01,2026-04-01,2750,UNPAID,N
+INV-012,OpsSuite,Operations,Warehouse Sync,2026-03-24,2026-04-24,4100,UNPAID,N

@@ -1,0 +1,21 @@
+expense_id,date,department,employee,category,project,vendor,amount,currency,approved
+E1001,2026-01-05,Engineering,Amit Verma,Cloud,Project Atlas,AWS,4200,USD,Y
+E1002,2026-01-07,Engineering,Neha Singh,Software,Project Atlas,JetBrains,899,USD,Y
+E1003,2026-01-08,Sales,Karan Mehta,Travel,Project Nova,United Airlines,3200,USD,Y
+E1004,2026-01-12,Marketing,Priya Nair,Office,Brand Refresh,OfficeWorks,1200,USD,N
+E1005,2026-01-18,Finance,Rohan Das,Software,ERP Cleanup,ExcelTools Inc,1500,USD,Y
+E1006,2026-01-22,Operations,Ananya Bose,Travel,Warehouse Sync,Delta Airlines,4800,USD,Y
+E1007,2026-02-02,Engineering,Amit Verma,Cloud,Project Atlas,Azure,7600,USD,Y
+E1008,2026-02-06,Engineering,Neha Singh,Training,Project Atlas,PyCon Training,2200,USD,Y
+E1009,2026-02-11,Sales,Rahul Khanna,Travel,Project Nova,Hilton,5100,USD,Y
+E1010,2026-02-19,Marketing,Meera Shah,Software,Brand Refresh,Adobe,3400,USD,Y
+E1011,2026-02-24,Finance,Vikram Rao,Office,ERP Cleanup,OfficeWorks,760,USD,Y
+E1012,2026-03-01,Operations,Nisha Iyer,Office,Warehouse Sync,Staples,2750,USD,Y
+E1013,2026-03-05,Engineering,Amit Verma,Cloud,Project Atlas,GCP,9200,USD,Y
+E1014,2026-03-08,Sales,Karan Mehta,Software,Project Nova,CRM Cloud,2500,USD,Y
+E1015,2026-03-12,Marketing,Priya Nair,Travel,Brand Refresh,Lufthansa,6800,USD,Y
+E1016,2026-03-19,Finance,Rohan Das,Training,ERP Cleanup,Finance Academy,1200,USD,N
+E1017,2026-03-23,Operations,Ananya Bose,Software,Warehouse Sync,OpsSuite,4100,USD,Y
+E1018,2026-04-02,Engineering,Amit Verma,Cloud,Project Atlas,AWS,11800,USD,Y
+E1019,2026-04-07,Sales,Rahul Khanna,Office,Project Nova,OfficeWorks,900,USD,Y
+E1020,2026-04-11,Marketing,Meera Shah,Software,Brand Refresh,Canva,1300,USD,Y

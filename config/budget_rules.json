@@ -1,0 +1,37 @@
+{
+  "Engineering": {
+    "Cloud": 32000,
+    "Software": 9000,
+    "Travel": 7000,
+    "Training": 6000,
+    "Office": 3000
+  },
+  "Sales": {
+    "Cloud": 6000,
+    "Software": 5000,
+    "Travel": 22000,
+    "Training": 4000,
+    "Office": 5500
+  },
+  "Marketing": {
+    "Cloud": 4500,
+    "Software": 7500,
+    "Travel": 9000,
+    "Training": 3000,
+    "Office": 6500
+  },
+  "Finance": {
+    "Cloud": 3500,
+    "Software": 6200,
+    "Travel": 5000,
+    "Training": 2500,
+    "Office": 4000
+  },
+  "Operations": {
+    "Cloud": 8000,
+    "Software": 8500,
+    "Travel": 12000,
+    "Training": 4500,
+    "Office": 9000
+  }
+}

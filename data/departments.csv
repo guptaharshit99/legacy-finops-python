@@ -1,0 +1,6 @@
+department_id,department_name,manager,region,active
+D001,Engineering,Asha Menon,APAC,Y
+D002,Sales,Rahul Khanna,North America,Y
+D003,Marketing,Meera Shah,Europe,Y
+D004,Finance,Vikram Rao,APAC,Y
+D005,Operations,Nisha Iyer,Global,Y
